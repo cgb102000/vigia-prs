@@ -12,8 +12,28 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "Crie antes o secret TELEGRAM_BOT_TOKEN."; exit 1; fi
-          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates" \
-            | jq -r '.result[] | (.message // .channel_post) | "chat id: \(.chat.id)  (\(.chat.first_name // .chat.title // "?"))"' \
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "❌ Crie antes o secret TELEGRAM_BOT_TOKEN."; exit 1; fi
+
+          eu=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getMe")
+          if [ "$(echo "$eu" | jq -r .ok)" != "true" ]; then
+            echo "❌ O Telegram recusou o token: $(echo "$eu" | jq -r .description)"
+            echo "Confira se o secret TELEGRAM_BOT_TOKEN tem o token inteiro, do jeito que o @BotFather mandou."
+            exit 1
+          fi
+          echo "✅ Token válido: bot @$(echo "$eu" | jq -r .result.username)"
+
+          webhook=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getWebhookInfo" | jq -r .result.url)
+          if [ -n "$webhook" ]; then
+            echo "⚠️ O bot tem um webhook configurado ($webhook), e com ele o Telegram não guarda as mensagens para consulta."
+          fi
+
+          atualizacoes=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates")
+          total=$(echo "$atualizacoes" | jq '.result | length')
+          echo "Mensagens recebidas pelo bot: $total"
+          echo "$atualizacoes" \
+            | jq -r '.result[] | (.message // .edited_message // .channel_post // .my_chat_member) | select(. != null) | "chat id: \(.chat.id)  (\(.chat.first_name // .chat.title // "?"))"' \
             | sort -u
-          echo "Se nada apareceu, mande um 'oi' para o bot no Telegram e rode de novo."
+
+          if [ "$total" = "0" ]; then
+            echo "Nenhuma mensagem ainda. Abra o bot no Telegram, toque em Iniciar, mande um 'oi' e rode de novo."
+          fi
