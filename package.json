@@ -1,0 +1,15 @@
+{
+  "name": "vigia-prs",
+  "version": "1.0.0",
+  "description": "Avisa no Telegram quando alguém comenta, revisa, integra ou fecha os seus PRs em projetos open source.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}

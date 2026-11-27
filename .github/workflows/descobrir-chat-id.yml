@@ -1,0 +1,19 @@
+name: Descobrir chat id do Telegram
+
+# Rode depois de mandar qualquer mensagem para o seu bot no Telegram.
+on:
+  workflow_dispatch:
+
+jobs:
+  chat-id:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Listar conversas recentes do bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "Crie antes o secret TELEGRAM_BOT_TOKEN."; exit 1; fi
+          curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates" \
+            | jq -r '.result[] | (.message // .channel_post) | "chat id: \(.chat.id)  (\(.chat.first_name // .chat.title // "?"))"' \
+            | sort -u
+          echo "Se nada apareceu, mande um 'oi' para o bot no Telegram e rode de novo."
