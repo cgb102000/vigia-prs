@@ -2,7 +2,7 @@
 
 Avisa no **Telegram** quando alguém comenta, revisa, aprova, pede alterações, integra ou fecha um pull request seu em projetos open source.
 
-Roda sozinho no **GitHub Actions** a cada 15 minutos, sem servidor e sem dependências: Node 20 com `fetch` nativo, a **API REST do GitHub** e o **Bot API do Telegram**.
+Roda sozinho no **GitHub Actions** a cada 15 minutos, sem servidor e sem dependências: Node 24 com `fetch` nativo, a **API REST do GitHub** e o **Bot API do Telegram**.
 
 ## O que ele avisa
 
