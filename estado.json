@@ -1,0 +1,124 @@
+{
+  "iniciado": true,
+  "prs": {
+    "FreezingMoon/AncientBeast#3276": {
+      "titulo": "feat(input): hover interface elements while sliding a finger on touch screens",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3276",
+      "estado": "open",
+      "ultimoComentario": 7227070685,
+      "ultimaRevisao": 0
+    },
+    "ant-design/ant-design#60002": {
+      "titulo": "fix(locale): add missing pt_BR clear and OTP cell labels and fix typos",
+      "url": "https://github.com/ant-design/ant-design/pull/60002",
+      "estado": "open",
+      "ultimoComentario": 7226753169,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3270": {
+      "titulo": "feat(vfx): fiery explosion over units hit mainly by burn damage",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3270",
+      "estado": "open",
+      "ultimoComentario": 7208710477,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3267": {
+      "titulo": "feat(vfx): lightning sparks over units hit mainly by shock damage",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3267",
+      "estado": "open",
+      "ultimoComentario": 7208549611,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3274": {
+      "titulo": "feat: say hi to curious players in the console and page source",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3274",
+      "estado": "open",
+      "ultimoComentario": 7208924152,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3275": {
+      "titulo": "feat(ui): morph ability icons on hover",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3275",
+      "estado": "open",
+      "ultimoComentario": 7208925069,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3273": {
+      "titulo": "feat(ui): fade units an ability can't target while hovering it",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3273",
+      "estado": "open",
+      "ultimoComentario": 7208712640,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3272": {
+      "titulo": "feat(ui): parallax tilt for the unit cards in the dash",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3272",
+      "estado": "open",
+      "ultimoComentario": 7208711846,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3271": {
+      "titulo": "feat(ui): count health indicator values towards their new value",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3271",
+      "estado": "open",
+      "ultimoComentario": 7208711277,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3269": {
+      "titulo": "feat(ui): glow the dash close icon when a finite time pool is set",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3269",
+      "estado": "open",
+      "ultimoComentario": 7208550896,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3268": {
+      "titulo": "feat(ui): color cancel icons by the active player",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3268",
+      "estado": "open",
+      "ultimoComentario": 7208550207,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3266": {
+      "titulo": "feat(drop): play a pickup sound when a drop is collected",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3266",
+      "estado": "open",
+      "ultimoComentario": 7203538775,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3265": {
+      "titulo": "fix(Uncle-Fungus): don't log Toxic Spores as used when it triggers",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3265",
+      "estado": "open",
+      "ultimoComentario": 7203538095,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3264": {
+      "titulo": "feat(demo): self playing bot demo when the main menu sits idle",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3264",
+      "estado": "open",
+      "ultimoComentario": 7202579759,
+      "ultimaRevisao": 0
+    },
+    "usebruno/bruno#9959": {
+      "titulo": "fix: show Generate Code copy button only on hover (#6979)",
+      "url": "https://github.com/usebruno/bruno/pull/9959",
+      "estado": "open",
+      "ultimoComentario": 7156027625,
+      "ultimaRevisao": 6039777228
+    },
+    "Navashub/task_manager#17": {
+      "titulo": "docs: add contributing guide",
+      "url": "https://github.com/Navashub/task_manager/pull/17",
+      "estado": "open",
+      "ultimoComentario": 4845394517,
+      "ultimaRevisao": 4631058587
+    },
+    "FlowiseAI/Flowise#6580": {
+      "titulo": "Fix sidebar active route sync when clicking Flowise logo",
+      "url": "https://github.com/FlowiseAI/Flowise/pull/6580",
+      "estado": "open",
+      "ultimoComentario": 4837000964,
+      "ultimaRevisao": 4595349238
+    }
+  }
+}
