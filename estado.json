@@ -1,11 +1,32 @@
 {
   "iniciado": true,
   "prs": {
+    "ant-design/ant-design#60002": {
+      "titulo": "fix(locale): add missing pt_BR clear and OTP cell labels and fix typos",
+      "url": "https://github.com/ant-design/ant-design/pull/60002",
+      "estado": "open",
+      "ultimoComentario": 7237915935,
+      "ultimaRevisao": 0
+    },
     "FreezingMoon/AncientBeast#3275": {
       "titulo": "feat(ui): morph ability icons on hover",
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3275",
       "estado": "open",
-      "ultimoComentario": 7227489442,
+      "ultimoComentario": 7233376988,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3271": {
+      "titulo": "feat(ui): count health indicator values towards their new value",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3271",
+      "estado": "open",
+      "ultimoComentario": 7232695880,
+      "ultimaRevisao": 0
+    },
+    "FreezingMoon/AncientBeast#3272": {
+      "titulo": "feat(ui): parallax tilt for the unit cards in the dash",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3272",
+      "estado": "open",
+      "ultimoComentario": 7232566436,
       "ultimaRevisao": 0
     },
     "FreezingMoon/AncientBeast#3264": {
@@ -57,20 +78,6 @@
       "ultimoComentario": 7227500798,
       "ultimaRevisao": 0
     },
-    "FreezingMoon/AncientBeast#3271": {
-      "titulo": "feat(ui): count health indicator values towards their new value",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3271",
-      "estado": "open",
-      "ultimoComentario": 7227498733,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3272": {
-      "titulo": "feat(ui): parallax tilt for the unit cards in the dash",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3272",
-      "estado": "open",
-      "ultimoComentario": 7227496649,
-      "ultimaRevisao": 0
-    },
     "FreezingMoon/AncientBeast#3273": {
       "titulo": "feat(ui): fade units an ability can't target while hovering it",
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3273",
@@ -83,20 +90,6 @@
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3274",
       "estado": "open",
       "ultimoComentario": 7227492534,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3276": {
-      "titulo": "feat(input): hover interface elements while sliding a finger on touch screens",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3276",
-      "estado": "open",
-      "ultimoComentario": 7227070685,
-      "ultimaRevisao": 0
-    },
-    "ant-design/ant-design#60002": {
-      "titulo": "fix(locale): add missing pt_BR clear and OTP cell labels and fix typos",
-      "url": "https://github.com/ant-design/ant-design/pull/60002",
-      "estado": "open",
-      "ultimoComentario": 7226753169,
       "ultimaRevisao": 0
     },
     "usebruno/bruno#9959": {
