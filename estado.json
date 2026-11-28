@@ -1,6 +1,13 @@
 {
   "iniciado": true,
   "prs": {
+    "FreezingMoon/AncientBeast#3273": {
+      "titulo": "feat(ui): fade units an ability can't target while hovering it",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3273",
+      "estado": "open",
+      "ultimoComentario": 7227494618,
+      "ultimaRevisao": 0
+    },
     "ant-design/ant-design#60002": {
       "titulo": "fix(locale): add missing pt_BR clear and OTP cell labels and fix typos",
       "url": "https://github.com/ant-design/ant-design/pull/60002",
@@ -76,20 +83,6 @@
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3270",
       "estado": "open",
       "ultimoComentario": 7227500798,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3273": {
-      "titulo": "feat(ui): fade units an ability can't target while hovering it",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3273",
-      "estado": "open",
-      "ultimoComentario": 7227494618,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3274": {
-      "titulo": "feat: say hi to curious players in the console and page source",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3274",
-      "estado": "open",
-      "ultimoComentario": 7227492534,
       "ultimaRevisao": 0
     },
     "usebruno/bruno#9959": {
