@@ -1,32 +1,18 @@
 {
   "iniciado": true,
   "prs": {
-    "FreezingMoon/AncientBeast#3272": {
-      "titulo": "feat(ui): parallax tilt for the unit cards in the dash",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3272",
-      "estado": "open",
-      "ultimoComentario": 7276863120,
-      "ultimaRevisao": 0
-    },
     "FreezingMoon/AncientBeast#3264": {
       "titulo": "feat(demo): self playing bot demo when the main menu sits idle",
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3264",
       "estado": "open",
-      "ultimoComentario": 7276742631,
+      "ultimoComentario": 7293592093,
       "ultimaRevisao": 0
     },
-    "FreezingMoon/AncientBeast#3269": {
-      "titulo": "feat(ui): glow the dash close icon when a finite time pool is set",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3269",
+    "FreezingMoon/AncientBeast#3272": {
+      "titulo": "feat(ui): parallax tilt for the unit cards in the dash",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3272",
       "estado": "open",
-      "ultimoComentario": 7276257700,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3271": {
-      "titulo": "feat(ui): count health indicator values towards their new value",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3271",
-      "estado": "open",
-      "ultimoComentario": 7276257112,
+      "ultimoComentario": 7284198205,
       "ultimaRevisao": 0
     },
     "FreezingMoon/AncientBeast#3273": {
