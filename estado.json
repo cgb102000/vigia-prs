@@ -22,13 +22,6 @@
       "ultimoComentario": 7227494618,
       "ultimaRevisao": 0
     },
-    "FreezingMoon/AncientBeast#3275": {
-      "titulo": "feat(ui): morph ability icons on hover",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3275",
-      "estado": "open",
-      "ultimoComentario": 7233376988,
-      "ultimaRevisao": 0
-    },
     "FreezingMoon/AncientBeast#3265": {
       "titulo": "fix(Uncle-Fungus): don't log Toxic Spores as used when it triggers",
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3265",
@@ -42,13 +35,6 @@
       "estado": "open",
       "ultimoComentario": 7227509195,
       "ultimaRevisao": 0
-    },
-    "usebruno/bruno#9959": {
-      "titulo": "fix: show Generate Code copy button only on hover (#6979)",
-      "url": "https://github.com/usebruno/bruno/pull/9959",
-      "estado": "open",
-      "ultimoComentario": 7156027625,
-      "ultimaRevisao": 6039777228
     },
     "Navashub/task_manager#17": {
       "titulo": "docs: add contributing guide",
