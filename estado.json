@@ -1,11 +1,11 @@
 {
   "iniciado": true,
   "prs": {
-    "FreezingMoon/AncientBeast#3264": {
-      "titulo": "feat(demo): self playing bot demo when the main menu sits idle",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3264",
+    "FreezingMoon/AncientBeast#3267": {
+      "titulo": "feat(vfx): lightning sparks over units hit mainly by shock damage",
+      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3267",
       "estado": "open",
-      "ultimoComentario": 7293592093,
+      "ultimoComentario": 7227507414,
       "ultimaRevisao": 0
     },
     "FreezingMoon/AncientBeast#3272": {
@@ -41,13 +41,6 @@
       "url": "https://github.com/FreezingMoon/AncientBeast/pull/3266",
       "estado": "open",
       "ultimoComentario": 7227509195,
-      "ultimaRevisao": 0
-    },
-    "FreezingMoon/AncientBeast#3267": {
-      "titulo": "feat(vfx): lightning sparks over units hit mainly by shock damage",
-      "url": "https://github.com/FreezingMoon/AncientBeast/pull/3267",
-      "estado": "open",
-      "ultimoComentario": 7227507414,
       "ultimaRevisao": 0
     },
     "usebruno/bruno#9959": {
